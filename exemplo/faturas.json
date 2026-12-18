@@ -1,0 +1,60 @@
+{
+  "reference_date": "2026-12-18",
+  "currency": "BRL",
+  "invoices": [
+    {
+      "id": "INV-1042",
+      "client": "Café Aurora (fictional)",
+      "amount": 3200,
+      "due_date": "2026-12-28",
+      "status": "open",
+      "dispute_reason": "",
+      "last_contact": "2026-12-10"
+    },
+    {
+      "id": "INV-1037",
+      "client": "Hotel Serra (fictional)",
+      "amount": 5400,
+      "due_date": "2026-11-25",
+      "status": "open",
+      "dispute_reason": "",
+      "last_contact": "2026-12-05"
+    },
+    {
+      "id": "INV-1029",
+      "client": "Clínica Vita (fictional)",
+      "amount": 7800,
+      "due_date": "2026-10-30",
+      "status": "disputed",
+      "dispute_reason": "quantity mismatch claimed",
+      "last_contact": "2026-11-20"
+    },
+    {
+      "id": "INV-1018",
+      "client": "Escola Girassol (fictional)",
+      "amount": 2100,
+      "due_date": "2026-09-15",
+      "status": "open",
+      "dispute_reason": "",
+      "last_contact": "2026-10-01"
+    },
+    {
+      "id": "INV-1004",
+      "client": "Restaurante Brasa (fictional)",
+      "amount": 9600,
+      "due_date": "2026-07-20",
+      "status": "disputed",
+      "dispute_reason": "service quality claimed",
+      "last_contact": "2026-09-12"
+    },
+    {
+      "id": "INV-1040",
+      "client": "Café Aurora (fictional)",
+      "amount": 1800,
+      "due_date": "2026-12-01",
+      "status": "paid",
+      "dispute_reason": "",
+      "last_contact": "2026-12-02"
+    }
+  ]
+}
